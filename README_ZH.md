@@ -1,5 +1,7 @@
 # blitz-sort
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 [English](https://github.com/exposir/blitz-sort/blob/main/README.md) | 简体中文
 
 超快速 JavaScript 排序库，**最高提升 159x**，平均提升 **19.9x**。
@@ -171,4 +173,4 @@ blitz-sort vs V8 原生 `.sort()` 基准测试:
 
 ## 许可证
 
-MIT
+[MITNC-1.1](LICENSE)

@@ -173,4 +173,4 @@ When sorting objects by a string key, pre-computes all keys once to avoid redund
 
 ## License
 
-MIT
+[MITNC-1.1](LICENSE)
