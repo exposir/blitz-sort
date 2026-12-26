@@ -1,5 +1,7 @@
 # blitz-sort
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 English | [简体中文](https://github.com/exposir/blitz-sort/blob/main/README_ZH.md)
 
 Ultra-fast sorting library for JavaScript. **Up to 159x faster**, averaging **19.9x** speedup over V8's native `.sort()`.
